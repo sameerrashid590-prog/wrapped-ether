@@ -1,5 +1,15 @@
 # Wrapped Ether
 
+## Recovered assignment
+
+The post-deployment walkthrough identifies the two-argument constructor, price freshness checks and reserve getters. The contract below joins its function blocks with the pragma from the lesson. A bytecode match has not been established.
+
+[Open the recovered files](./original/)
+
+## Earlier upload and practice files
+
+The notes below accompanied the earlier upload. Files elsewhere in this repository include reconstructed practice examples.
+
 ## Earlier Sepolia exercise
 
 The original assignment covered depositing ETH to mint wrapped tokens, burning them to withdraw ETH, and reading a Chainlink price feed. The session recorded a Sepolia deployment and matching balances. [Recorded contract address](https://sepolia.etherscan.io/address/0xc2501f1154b7347a9e7cce061058b691d8b01fee)
